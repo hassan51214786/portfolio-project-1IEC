@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickNotify | portfolio project 1IEC | Hassan Ali</title>
+  <meta name="description" content="One form submission logs a lead, alerts the owner by email and Slack, and lets the customer know their inquiry arrived.">
+  <meta name="theme-color" content="#faf9f5">
+  <meta property="og:title" content="QuickNotify · portfolio project 1IEC">
+  <meta property="og:description" content="One form submission logs a lead, alerts the owner by email and Slack, and lets the customer know their inquiry arrived.">
+  <link rel="preload" href="DM-Sans-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="workflow.js" defer></script>
+  <script src="portfolio.js" defer></script>
+</head>
+<body class="quick" id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="wrap">
+  <a href="#top" class="brand"><span class="mark" aria-hidden="true">HA</span>Hassan Ali</a>
+  <nav aria-label="Project"><a href="#demo">Demo</a><a href="#process">How it works</a><a href="#evidence">Project files</a></nav>
+  <a class="toplink" id="repo" href="https://github.com/hassan51214786/portfolio-project-1IEC" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a>
+</header>
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <div class="label">IEC Portfolio &nbsp; / &nbsp; Project 01</div>
+      <h1>QuickNotify<span>.</span></h1>
+      <p>One form submission logs a lead, alerts the owner by email and Slack, and lets the customer know their inquiry arrived.</p>
+      <div class="buttons"><a class="btn primary" href="#demo"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5V19L19 12Z"/></svg> Try the workflow</a><a class="btn" href="QuickNotify-Portfolio.pdf" target="_blank" rel="noopener noreferrer">View PDF <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a></div>
+    </div>
+    <img src="overview.svg" alt="A Google Forms lead flows through Zapier to a spreadsheet, two emails and Slack." width="640" height="486" fetchpriority="high">
+  </section>
+  <dl class="wrap meta">
+    <div><dt>Project</dt><dd>Lead automation</dd></div>
+    <div><dt>Built with</dt><dd>Zapier · Google Forms · Sheets · Gmail · Slack</dd></div>
+    <div><dt>By</dt><dd>Hassan Ali</dd></div>
+  </dl>
+  
+  <section class="wrap segment" id="demo">
+    <div class="intro"><div class="label">01 / Interactive demo</div><h2>Follow one inquiry.</h2><p>Choose a fictional lead and run the workflow. You can inspect each result. The demo stays in your browser and sends no messages.</p></div>
+    <div class="panel flow">
+      <div class="formbox">
+        <span class="mini">Google Forms · Sample response</span>
+        <label for="case">Inquiry</label>
+        <select id="case">
+          <option value="0">Website consultation</option>
+          <option value="1">Product photography</option>
+          <option value="2">Coaching session</option>
+        </select>
+        <div class="sheet">
+          <strong id="name">Sara Malik</strong>
+          <span id="address">sara@example.com</span>
+          <p id="question">Could we talk about a website for my bakery this Thursday?</p>
+        </div>
+        <button id="run" class="btn primary"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M7 5V19L19 12Z"/></svg><span>Run sample</span></button>
+      </div>
+      <div class="steps">
+        <div class="between"><strong>Zapier actions</strong><output id="count" aria-live="polite">0 of 4</output></div>
+        <progress id="progress" value="0" max="4" aria-label="Completed actions"></progress>
+        <div id="events">
+          <details><summary><span class="num">01</span><b>Add a row</b><small>Sheets</small><span class="expand">+</span></summary><p></p></details><details><summary><span class="num">02</span><b>Email the owner</b><small>Gmail</small><span class="expand">+</span></summary><p></p></details><details><summary><span class="num">03</span><b>Reply to the lead</b><small>Gmail</small><span class="expand">+</span></summary><p></p></details><details><summary><span class="num">04</span><b>Notify the team</b><small>Slack</small><span class="expand">+</span></summary><p></p></details>
+        </div>
+        <p id="tip" class="quiet" role="status">Expand a step to preview its output.</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap segment" id="process">
+    <div class="intro"><div class="label">02 / Design decisions</div><h2>The gap after “Submit”</h2><p>A consultant may be with a client when a new inquiry arrives. I mapped what the person filling in the form needs and what the owner needs when they return.</p></div>
+    <div class="notes">
+      <div class="note"><div class="label">01 / Record</div><h2>One place to follow up</h2><p>A Google Forms submission triggers the Zap. Google Sheets keeps a row for each lead so the owner can return to the list after a call.</p></div>
+      <div class="note"><div class="label">02 / Acknowledge</div><h2>Two different emails</h2><p>The owner gets the inquiry details. The prospective client gets a short confirmation that their request arrived. A personal reply still comes from the owner.</p></div>
+      <div class="note"><div class="label">03 / Notify</div><h2>A second way to notice</h2><p>Slack brings the alert into the team’s working channel. The owner can see it without repeatedly checking the form or opening another inbox.</p></div>
+    </div>
+  </section>
+  <section class="wrap segment" id="evidence">
+    <div class="intro"><div class="label">03 / Original work</div><h2>From the map to the Zap</h2><p>The Miro board maps the customer journey. The Zapier editor shows the trigger and four actions in their configured order.</p></div>
+    <figure class="gallery"><div class="choices"><button type="button" data-view="0" aria-pressed="true">Zapier workflow</button><button type="button" data-view="1" aria-pressed="false">Miro overview</button></div>
+      <div class="frame" data-frame="0">
+        <a href="zap.png" target="_blank" rel="noopener noreferrer" aria-label="Open zapier workflow screenshot at full size">
+          <img alt="The five steps in the original Quick Notify automation." src="zap.png" loading="lazy">
+        </a>
+        <div class="caption"><span>The five steps in the original Quick Notify automation.</span><a href="zap.png" target="_blank" rel="noopener noreferrer">Full size <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a></div>
+      </div>
+      <div class="frame" data-frame="1" hidden>
+        <a href="journey.png" target="_blank" rel="noopener noreferrer" aria-label="Open miro overview screenshot at full size">
+          <img alt="The service provider, the workflow and the intended business impact." src="journey.png" loading="lazy">
+        </a>
+        <div class="caption"><span>The service provider, the workflow and the intended business impact.</span><a href="journey.png" target="_blank" rel="noopener noreferrer">Full size <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a></div>
+      </div></figure>
+    <div class="files">
+      <a class="file" href="QuickNotify-Portfolio.pdf" target="_blank" rel="noopener noreferrer"><small>3-page PDF</small><strong>Original portfolio</strong><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a>
+      <a class="file" href="https://miro.com/app/board/uXjVHvjttMo=/?share_link_id=626219976865" target="_blank" rel="noopener noreferrer"><small>Miro board</small><strong>Customer journey map</strong><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a>
+      <a class="file" href="https://github.com/hassan51214786/portfolio-project-1IEC/blob/main/workflow.md" target="_blank" rel="noopener noreferrer"><small>Markdown</small><strong>Setup and test guide</strong><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6H18V18"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <div><strong>QuickNotify</strong><span>IEC Portfolio · Hassan Ali</span></div>
+  <a class="other" href="https://hassan51214786.github.io/Portfolio-project-2-IEC/">StudyPilot <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12H20M13 5 20 12 13 19"/></svg></a>
+  <a href="#top">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 20V4M5 11 12 4 19 11"/></svg></a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 486" width="640" height="486" role="img"><title>Automated lead response</title><defs>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.05" fill="white" opacity=".19"/></pattern>
+    <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#000014" flood-opacity=".32"/></filter>
+    <radialGradient id="b"><stop stop-color="#464070"/><stop offset="1" stop-color="#1c1c32"/></radialGradient>
+    <linearGradient id="tone" x2="0.9" y2="1"><stop stop-color="#ff9f73"/><stop offset="1" stop-color="#ff7849"/></linearGradient>
+    </defs>
+    <rect width="640" height="486" fill="url(#b)"/>
+    <rect width="640" height="486" fill="url(#dots)"/>
+    <g fill="none" stroke="#a399ff" stroke-opacity=".24"><circle cx="320" cy="243" r="202"/><circle cx="320" cy="243" r="170"/><circle cx="320" cy="243" r="136"/></g>
+    <g font-family="Arial, sans-serif" fill="#1c1c32">
+    
+    <path d="M146 241 H231 M332 240 H402 Q427 240 427 215 V99 Q427 84 442 84 H479 M427 180 H479 M427 301 H479 M400 240 Q427 240 427 266 V385 Q427 400 442 400 H479" fill="none" stroke="#a69bff" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#ece3ff"><circle cx="193" cy="241" r="5"/><circle cx="427" cy="179" r="5"/><circle cx="427" cy="301" r="5"/><circle cx="427" cy="354" r="4"/><circle cx="427" cy="125" r="4"/></g>
+    <g transform="translate(301,240)" filter="url(#shadow)">
+      <rect x="-74" y="-74" width="148" height="148" rx="40" fill="url(#tone)" stroke="#ffb392" stroke-width="2"/>
+      <path d="M10-48 -36 6 H-7 L-14 47 37-9 H7Z" fill="#211b2b" stroke="#211b2b" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+    <g fill="#fff" font-size="22" font-weight="bold" text-anchor="middle"><text x="301" y="351">Zapier</text></g>
+    <g transform="translate(34,178)" filter="url(#shadow)">
+      <rect width="123" height="126" rx="19" fill="#fffdfa"/>
+      <path d="M42 22H68L80 34V73H42Z" fill="#8151c8"/>
+      <path d="M68 22V35H80" fill="#cbaefe"/>
+      <path d="M55 43H73 M55 51H73 M55 59H73" stroke="white" stroke-width="2.5"/>
+      <g fill="white"><circle cx="49" cy="43" r="1.65"/><circle cx="49" cy="51" r="1.65"/><circle cx="49" cy="59" r="1.65"/></g>
+      <text x="61" y="101" font-size="18" text-anchor="middle" font-weight="bold">New lead</text>
+    </g><g transform="translate(462 52)" filter="url(#shadow)"><rect width="156" height="64" rx="15" fill="#fffdf9"/><rect x="16" y="17" width="24" height="30" rx="3" fill="#189b61"/><path d="M21 26H35V40H21Z M21 33H35 M28 26V40" stroke="#fff" stroke-width="1.9" fill="none"/><text x="52" y="38" font-size="17" font-weight="bold">Log lead</text></g><g transform="translate(462 148)" filter="url(#shadow)"><rect width="156" height="64" rx="15" fill="#fffdf9"/><path d="M16 43V23L28 33 40 23V43" stroke="#e4503a" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M16 43V29" stroke="#4285f4" stroke-width="5"/><path d="M40 43V29" stroke="#21a66b" stroke-width="5"/><text x="52" y="38" font-size="17" font-weight="bold">Alert owner</text></g><g transform="translate(462 269)" filter="url(#shadow)"><rect width="156" height="64" rx="15" fill="#fffdf9"/><path d="M16 43V23L28 33 40 23V43" stroke="#e4503a" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M16 43V29" stroke="#4285f4" stroke-width="5"/><path d="M40 43V29" stroke="#21a66b" stroke-width="5"/><text x="52" y="38" font-size="17" font-weight="bold">Reply</text></g><g transform="translate(462 368)" filter="url(#shadow)"><rect width="156" height="64" rx="15" fill="#fffdf9"/><g transform="translate(28 32) rotate(0)" fill="#23b7e3"><rect x="-14" y="-7" width="13" height="6" rx="3"/><circle cx="-4" cy="-11" r="3"/></g><g transform="translate(28 32) rotate(90)" fill="#39bc8d"><rect x="-14" y="-7" width="13" height="6" rx="3"/><circle cx="-4" cy="-11" r="3"/></g><g transform="translate(28 32) rotate(180)" fill="#efae23"><rect x="-14" y="-7" width="13" height="6" rx="3"/><circle cx="-4" cy="-11" r="3"/></g><g transform="translate(28 32) rotate(270)" fill="#e7155a"><rect x="-14" y="-7" width="13" height="6" rx="3"/><circle cx="-4" cy="-11" r="3"/></g><text x="52" y="38" font-size="17" font-weight="bold">Slack</text></g></g></svg>
